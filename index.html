@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+window.__resources = {
+  "https://unpkg.com/react@18.3.1/umd/react.production.min.js": "assets/js/react.production.min.js",
+  "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js": "assets/js/react-dom.production.min.js"
+};
+</script>
+<script src="assets/js/dc-runtime.js"></script>
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Ghousia Bakery — Fresh from the Oven Since 2004</title>
+<meta name="description" content="Ghousia Bakery, Darul Uloom Road, Shadman Town, Karachi. Fresh bread and rusk from 6 AM, patties at eight, cake rusk at four. Cakes and khatam trays to order. Open 6 AM to 11 PM, seven days a week.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-500-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-500-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-500-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-600-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-600-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-600-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-700-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-700-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/fraunces-700-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-400-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-400-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-400-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-400-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-400-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-500-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-500-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-500-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-500-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-500-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-600-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-600-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-600-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-600-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/ibmplexmono-600-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-greek.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/manrope-400-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-greek.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/manrope-500-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-cyrillic.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-greek.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/manrope-600-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<script src="assets/js/image-slot.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#FBF3E4; }
+  body { -webkit-font-smoothing:antialiased; }
+  * { box-sizing:border-box; }
+  button { font:inherit; color:inherit; background:none; border:none; margin:0; }
+  a { color:#C1622D; text-decoration:none; }
+  a:hover { color:#2C1B10; }
+  ::selection { background:#C1622D; color:#FBF3E4; }
+  :focus-visible { outline:2px solid #C1622D; outline-offset:3px; }
+  @keyframes flapIn {
+    0%   { transform:rotateX(-92deg); opacity:.25; }
+    55%  { transform:rotateX(10deg); opacity:1; }
+    78%  { transform:rotateX(-4deg); }
+    100% { transform:rotateX(0deg); opacity:1; }
+  }
+  @keyframes riseIn {
+    from { opacity:0; transform:translateY(10px); }
+    to   { opacity:1; transform:translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; }
+  }
+  image-slot::part(image) { touch-action: pan-y; }
+</style>
+</helmet>
+
+<div style="background:#FBF3E4;color:#2C1B10;font-family:Manrope,system-ui,sans-serif;min-height:100vh;overflow-x:hidden">
+
+  <header style="position:sticky;top:0;z-index:40;background:rgba(251,243,228,.9);backdrop-filter:blur(12px);border-bottom:1px solid #E7D6B2">
+    <div style="max-width:1240px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <button sc-camel-on-click="{{ goHome }}" style="display:flex;align-items:baseline;gap:10px;cursor:pointer">
+        <span style="font-family:'Fraunces',serif;font-weight:700;font-size:26px;letter-spacing:.01em">Ghousia Bakery</span>
+        <span style="width:7px;height:7px;background:#C1622D;display:block;transform:translateY(-3px)"></span>
+      </button>
+
+      <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+        <nav style="display:flex;align-items:center;gap:34px">
+          <sc-for list="{{ nav }}" as="n" hint-placeholder-count="5">
+            <button sc-camel-on-click="{{ n.go }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:8px 0;border-bottom:1px solid transparent;color:{{ n.fg }};border-bottom-color:{{ n.line }}" style-hover="color:#2C1B10">{{ n.label }}</button>
+          </sc-for>
+          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;padding:12px 20px;font-weight:600;cursor:pointer" style-hover="background:#A8501F">Order Now</button>
+        </nav>
+      </sc-if>
+
+      <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+        <button sc-camel-on-click="{{ toggleMenu }}" aria-label="Menu" style="display:flex;flex-direction:column;gap:5px;padding:12px;cursor:pointer;border:1px solid #D8C29A">
+          <span style="width:20px;height:1.5px;background:#2C1B10;display:block"></span>
+          <span style="width:20px;height:1.5px;background:#2C1B10;display:block"></span>
+          <span style="width:13px;height:1.5px;background:#C1622D;display:block"></span>
+        </button>
+      </sc-if>
+    </div>
+
+    <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+      <nav style="border-top:1px solid #E7D6B2;padding:12px 24px 22px;display:flex;flex-direction:column;gap:2px;animation:riseIn .25s ease">
+        <sc-for list="{{ nav }}" as="n" hint-placeholder-count="5">
+          <button sc-camel-on-click="{{ n.go }}" style="text-align:left;font-family:'Fraunces',serif;font-size:26px;letter-spacing:.01em;padding:14px 0;min-height:48px;cursor:pointer;border-bottom:1px solid #EEE1C4;color:{{ n.fg }}">{{ n.label }}</button>
+        </sc-for>
+      </nav>
+    </sc-if>
+  </header>
+
+  <!-- ══════════════ HOME ══════════════ -->
+  <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+  <main>
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,9vw,128px) 24px clamp(40px,6vw,72px)">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,5vw,48px)">
+        <span style="width:36px;height:1px;background:#C1622D;display:block"></span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#8C7859">Artisan Bakery · Est. 2004 · Shadman Town, Karachi</span>
+      </div>
+      <h1 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(46px,10vw,130px);line-height:.98;letter-spacing:-.01em;text-wrap:balance">Bread out of the<br>oven at <span style="color:#C1622D">six.</span></h1>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-top:clamp(32px,5vw,56px);align-items:end">
+        <p style="margin:0;max-width:46ch;color:#6E5B47;font-size:17px;line-height:1.65">Everything on the shelf is baked the same day it's sold — bread and rusk at six, patties at eight, cake rusk by four. What doesn't sell by eleven at night doesn't come back out in the morning.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;white-space:nowrap;padding:18px 30px;font-weight:600;cursor:pointer;min-height:48px" style-hover="background:#A8501F">Order on WhatsApp</button>
+          <button sc-camel-on-click="{{ goMenu }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #D8C29A;white-space:nowrap;padding:18px 30px;cursor:pointer;min-height:48px;color:#2C1B10" style-hover="border-color:#C1622D;color:#C1622D">See today's menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- split-flap stat ticker -->
+    <section aria-label="Live bakery metrics" style="border-top:1px solid #E7D6B2;border-bottom:1px solid #E7D6B2;background:#F3E7CC">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,44px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(28px,4vw,48px)">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8C7859">Loaves baked today</span>
+          {{ tickerLoaves }}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8C7859">Parchis delivered today</span>
+          {{ tickerOrders }}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8C7859">Average rating</span>
+          {{ tickerRating }}
+        </div>
+      </div>
+    </section>
+
+    <section style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(40px,5vw,64px)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2">
+        <sc-for list="{{ entries }}" as="e" hint-placeholder-count="3">
+          <button sc-camel-on-click="{{ e.go }}" style="background:#FBF3E4;text-align:left;padding:clamp(28px,4vw,44px) clamp(24px,3vw,36px);cursor:pointer;display:flex;flex-direction:column;gap:18px;min-height:250px;transition:background .25s ease" style-hover="background:#F5EAD3">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#C1622D">{{ e.num }}</span>
+            <span style="font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4vw,38px);letter-spacing:.005em;line-height:1.05">{{ e.title }}</span>
+            <span style="color:#7A6650;font-size:15px;line-height:1.6;max-width:32ch">{{ e.body }}</span>
+            <span style="margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2C1B10">{{ e.cta }} →</span>
+          </button>
+        </sc-for>
+      </div>
+    </section>
+
+    <!-- ══════════════ REGULARS ══════════════ -->
+    <section style="border-top:1px solid #E7D6B2;background:#F3E7CC">
+      <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) 24px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">From the street</span>
+        <h2 style="margin:14px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,5vw,54px);line-height:1.02;letter-spacing:-.005em">What the regulars say.</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2;margin-top:clamp(28px,4vw,44px)">
+          <sc-for list="{{ quotes }}" as="q" hint-placeholder-count="3">
+            <figure style="margin:0;background:#F3E7CC;padding:clamp(24px,3vw,32px)">
+              <p style="margin:0;font-family:'Fraunces',serif;font-size:clamp(19px,2.2vw,23px);line-height:1.35">"{{ q.text }}"</p>
+              <footer style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#A8501F">{{ q.who }}</footer>
+            </figure>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+  </main>
+  </sc-if>
+
+  <!-- ══════════════ MENU ══════════════ -->
+  <sc-if value="{{ isMenu }}" hint-placeholder-val="{{ false }}">
+  <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">02 / Menu</span>
+    <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Six bakes.<br>Baked to the clock.</h2>
+    <p style="margin:24px 0 0;max-width:54ch;color:#6E5B47;font-size:17px;line-height:1.65">Every bake runs on a fixed batch time and comes out the same hour, day after day, so you always know when to send the parchi.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2;margin-top:clamp(36px,5vw,64px)">
+      <sc-for list="{{ menu }}" as="m" hint-placeholder-count="6">
+        <article style="background:#FBF3E4;padding:clamp(26px,3.5vw,38px);display:flex;flex-direction:column;gap:16px;transition:background .25s ease" style-hover="background:#F5EAD3">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#A6906D">{{ m.num }}</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#2C1B10">{{ m.outTime }}</span>
+          </div>
+          <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3vw,30px);line-height:1.05;letter-spacing:.005em">{{ m.name }}</h3>
+          <p style="margin:0;color:#7A6650;font-size:15px;line-height:1.6">{{ m.blurb }}</p>
+          <div style="margin-top:auto;padding-top:20px;border-top:1px solid #EEE1C4;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#6E5B47">{{ m.price }}</span>
+            <div style="display:flex;align-items:center;gap:8px">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#A6906D">{{ m.category }}</span>
+              <div style="display:flex;gap:3px">
+                <sc-for list="{{ m.bars }}" as="b" hint-placeholder-count="5">
+                  <span style="width:14px;height:4px;display:block;background:{{ b.bg }}"></span>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ══════════════ TEAM ══════════════ -->
+  <sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
+  <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">03 / Team</span>
+    <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Four people.<br>One counter.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(28px,3.5vw,44px);margin-top:clamp(36px,5vw,64px)">
+      <sc-for list="{{ team }}" as="t" hint-placeholder-count="4">
+        <article style="display:flex;flex-direction:column;gap:20px">
+          <div style="position:relative;width:100%;aspect-ratio:3/4;background:#F3E7CC;border:1px solid #E7D6B2">
+            <image-slot id="{{ t.slot }}" shape="rect" placeholder="{{ t.slotHint }}"></image-slot>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">{{ t.roleLabel }}</span>
+            <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3vw,29px);letter-spacing:.005em;line-height:1.05">{{ t.name }}</h3>
+            <p style="margin:0;color:#7A6650;font-size:15px;line-height:1.6">{{ t.bio }}</p>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D;padding-top:6px">{{ t.meta }}</span>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </main>
+  </sc-if>
+
+  <!-- ══════════════ CAKES ══════════════ -->
+  <sc-if value="{{ isCakes }}" hint-placeholder-val="{{ false }}">
+  <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">04 / Cakes</span>
+    <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Give us a day.<br>We'll get it right.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:clamp(36px,5vw,64px)">
+      <sc-for list="{{ tiers }}" as="p" hint-placeholder-count="3">
+        <article style="padding:clamp(30px,4vw,44px);display:flex;flex-direction:column;gap:22px;border:1px solid #E7D6B2;background:{{ p.bg }};color:{{ p.fg }}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <span style="font-family:'Fraunces',serif;font-weight:600;font-size:23px;letter-spacing:.005em">{{ p.name }}</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;flex:0 0 auto;padding:5px 9px;border:1px solid {{ p.badgeLine }};color:{{ p.badgeFg }}">{{ p.badge }}</span>
+          </div>
+          <div style="display:flex;align-items:flex-end;gap:6px">
+            <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:clamp(40px,5.5vw,56px);letter-spacing:-.02em;line-height:.9">{{ p.price }}</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:{{ p.muted }};padding-bottom:8px">{{ p.unit }}</span>
+          </div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:{{ p.muted }}">{{ p.blurb }}</p>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;border-top:1px solid {{ p.line }};padding-top:22px">
+            <sc-for list="{{ p.features }}" as="f" hint-placeholder-count="4">
+              <li style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5">
+                <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:{{ p.tick }};padding-top:2px">/</span>
+                <span>{{ f.text }}</span>
+              </li>
+            </sc-for>
+          </ul>
+          <button sc-camel-on-click="{{ p.order }}" style="margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:17px 24px;min-height:48px;cursor:pointer;font-weight:600;background:{{ p.btnBg }};color:{{ p.btnFg }};border:1px solid {{ p.btnLine }}">{{ p.cta }}</button>
+        </article>
+      </sc-for>
+    </div>
+    <p style="margin:28px 0 0;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D;line-height:1.7">Khatam trays of mixed khatai, rusk and cake rusk are priced by weight, two days' notice. Bulk bread for shops and canteens at wholesale rate, ten loaves and over.</p>
+  </main>
+  </sc-if>
+
+  <!-- ══════════════ ORDER ══════════════ -->
+  <sc-if value="{{ isOrder }}" hint-placeholder-val="{{ false }}">
+  <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">05 / Order</span>
+    <div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-top:18px">
+      <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">The oven board</h2>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#A6906D">{{ boardStamp }}</span>
+    </div>
+
+    <div role="tablist" aria-label="Day" style="display:flex;flex-wrap:wrap;gap:1px;background:#E7D6B2;border:1px solid #E7D6B2;margin-top:clamp(28px,4vw,44px)">
+      <sc-for list="{{ days }}" as="d" hint-placeholder-count="7">
+        <button role="tab" sc-camel-on-click="{{ d.go }}" style="flex:1 1 96px;min-height:52px;padding:14px 10px;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;display:flex;flex-direction:column;gap:5px;align-items:center;background:{{ d.bg }};color:{{ d.fg }}" style-hover="color:#2C1B10">
+          <span>{{ d.label }}</span>
+          <span style="font-size:9px;letter-spacing:.14em;color:{{ d.sub }}">{{ d.count }}</span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div style="border:1px solid #E7D6B2;border-top:none;background:#F3E7CC">
+      <div style="display:flex;gap:16px;padding:14px 20px;border-bottom:1px solid #E7D6B2;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#A6906D">
+        <span style="flex:0 0 74px">Time</span>
+        <span style="flex:1 1 170px">Batch</span>
+        <span style="flex:0 1 130px">Baker</span>
+        <span style="flex:0 0 78px">Trays</span>
+        <span style="flex:0 0 112px;text-align:right">Status</span>
+      </div>
+      <sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+        <button sc-camel-on-click="{{ r.go }}" disabled="{{ r.disabled }}" aria-label="{{ r.aria }}" style="width:100%;text-align:left;display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:20px;border-bottom:1px solid #EEE1C4;cursor:{{ r.cursor }};transition:background .2s ease;background:{{ r.rowBg }}" style-hover="background:#EFE1C4">
+          <span style="flex:0 0 74px;font-family:'IBM Plex Mono',monospace;font-size:15px;letter-spacing:.02em;color:{{ r.timeFg }}">{{ r.time }}</span>
+          <span style="flex:1 1 170px;font-family:'Fraunces',serif;font-weight:600;font-size:20px;letter-spacing:.005em;color:{{ r.nameFg }}">{{ r.item }}</span>
+          <span style="flex:0 1 130px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#8C7859">{{ r.baker }}</span>
+          <span style="flex:0 0 78px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:{{ r.capFg }}">{{ r.cap }}</span>
+          <span style="flex:0 0 112px;display:flex;justify-content:flex-end">
+            <sc-if value="{{ r.isBooked }}" hint-placeholder-val="{{ false }}">
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:11px;letter-spacing:.16em;padding:8px 12px;background:#C1622D;color:#FBF3E4;transform-origin:top center;animation:flapIn .5s cubic-bezier(.28,.8,.3,1) both;border-top:1px solid rgba(44,27,16,.25)">RESERVED</span>
+            </sc-if>
+            <sc-if value="{{ r.isOpen }}" hint-placeholder-val="{{ true }}">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;padding:8px 12px;border:1px solid #D8C29A;color:#2C1B10">OPEN</span>
+            </sc-if>
+            <sc-if value="{{ r.isFull }}" hint-placeholder-val="{{ false }}">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;padding:8px 12px;border:1px solid #E4D5B4;color:#B4A27E">SOLD OUT</span>
+            </sc-if>
+          </span>
+        </button>
+      </sc-for>
+    </div>
+
+    <sc-if value="{{ hasConfirm }}" hint-placeholder-val="{{ false }}">
+      <div role="status" style="margin-top:28px;border:1px solid #C1622D;background:#FBEEDD;padding:clamp(24px,3.5vw,34px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;animation:riseIn .3s ease">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#A8501F">Reserved on WhatsApp · {{ confirmRef }}</span>
+          <span style="font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3.2vw,30px);letter-spacing:.005em;line-height:1.05">{{ confirmTitle }}</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6E5B47;letter-spacing:.04em">{{ confirmMeta }}</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <button sc-camel-on-click="{{ cancelBooking }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #D8C29A;padding:15px 22px;min-height:48px;cursor:pointer;color:#2C1B10" style-hover="border-color:#2C1B10">Release tray</button>
+          <button sc-camel-on-click="{{ dismissConfirm }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;font-weight:600;padding:15px 22px;min-height:48px;cursor:pointer" style-hover="background:#A8501F">Done</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <div style="margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
+      <div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#C1622D">Friday</span>
+        <p style="margin:8px 0 0;color:#6E5B47;font-size:14px;line-height:1.6">The shutter comes down from 1:00 to 2:30 for jumma. The eleven o'clock khatai will still be there when we open back up — the patties usually won't.</p>
+      </div>
+      <div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#C1622D">Ramzan</span>
+        <p style="margin:8px 0 0;color:#6E5B47;font-size:14px;line-height:1.6">The oven runs to a different clock. Rusk, papey and bread out by 3 AM for sehri; samosas and pakoras from 4 PM. Ask at the counter for the month's timings.</p>
+      </div>
+    </div>
+
+    <p style="margin:24px 0 0;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D;line-height:1.7">Tap an open batch to reserve a tray and send the parchi on WhatsApp. We'll confirm what's actually on the shelf before the bike leaves.</p>
+  </main>
+  </sc-if>
+
+  <footer style="border-top:1px solid #E7D6B2;background:#F3E7CC">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;align-items:start">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <span style="font-family:'Fraunces',serif;font-weight:700;font-size:24px;letter-spacing:.005em">Ghousia Bakery</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D">On Darul Uloom Road since 2004.</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Hours</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Mon–Sun · 6:00 AM – 11:00 PM</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Friday break · 1:00 – 2:30 PM</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Visit</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Darul Uloom Road, Shadman Town</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Kala Board, Karachi 75050</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">0332 0000000 · WhatsApp</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Delivery</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Shadman Town, Sahibdad Goth</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">and the Kala Board side of Model Colony</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Rs 60 charge, free over Rs 1,500</span>
+      </div>
+    </div>
+    <div style="max-width:1240px;margin:0 auto;padding:0 24px 36px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:#B4A27E">© 2026 Ghousia Bakery · Prices are approximate and move with the market — the counter rate on the day is the real one.</span>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
+const AMBER = '#C1622D', INK = '#2C1B10', SAND = '#8C7859';
+const WHATSAPP = '923320000000';
+
+function waLink(text) {
+  return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+}
+
+const MENU = [
+  { name: 'Bread (Double Roti)', outTime: '6 AM & 7 PM', category: 'Daily', popularity: 5,
+    price: 'Rs 140 / loaf', blurb: 'Baked twice a day so the evening loaf is as soft as the morning one.' },
+  { name: 'Rusk & Papey', outTime: '6:00 AM', category: 'Daily', popularity: 4,
+    price: 'Rs 60 / 250 g', blurb: 'The dry, twice-baked kind that holds up in chai without going to pieces. Sold loose, by weight.' },
+  { name: 'Chicken & Vegetable Patties', outTime: '8:00 AM', category: 'Limited', popularity: 5,
+    price: 'Rs 70–90 / each', blurb: 'Folded and baked at eight. Gone by early afternoon most days.' },
+  { name: 'Nan Khatai', outTime: '11:00 AM', category: 'Daily', popularity: 4,
+    price: 'Rs 280 / 500 g', blurb: 'Short, crumbly, semolina-heavy — bought by the half kilo without tasting first.' },
+  { name: 'Cake Rusk', outTime: '4:00 PM', category: 'Daily', popularity: 3,
+    price: 'Rs 320 / 500 g', blurb: "Cut from the day's plain cake and baked again until the edges catch." },
+  { name: 'Bakarkhani & Sheermal', outTime: '4:00 PM', category: 'Weekend favourite', popularity: 5,
+    price: 'Rs 90–120 / each', blurb: 'Made in the afternoon batch — Thursday and Friday evenings they go faster than we can stack them.' }
+];
+
+const TEAM = [
+  { name: 'Haji Abdul Rasheed', role: 'Founder', slot: 'ghousia-team-abdul-rasheed',
+    bio: 'Opened the shutter in 2004 with one oven and a handcart for deliveries. Still drops by most mornings to check the first batch.',
+    meta: 'Founder · Since 2004' },
+  { name: 'Ustad Shakeel', role: 'Head Baker', slot: 'ghousia-team-shakeel',
+    bio: 'On this oven longer than most of the street has lived here. Nothing on the shelf is more than a day old, and he can tell you why by smell alone.',
+    meta: 'Head Baker · Since 2007' },
+  { name: 'Faisal Rasheed', role: 'Manager', slot: 'ghousia-team-faisal',
+    bio: "Haji sahib's son. Runs the counter, the khata book, and the WhatsApp parchi line — often all three at once.",
+    meta: 'Manager · Since 2011' },
+  { name: 'Bilal', role: 'Delivery', slot: 'ghousia-team-bilal',
+    bio: 'The knock on the gate everyone in Shadman Town already recognises. Twenty to thirty minutes, longer in the evening rush.',
+    meta: 'Delivery · Since 2018' }
+];
+
+const TIERS = [
+  { name: 'Plain Sponge', badge: 'Everyday', price: 'Rs 700', unit: '/ lb', featured: false,
+    blurb: 'Simple vanilla sponge, iced and written to order.',
+    features: ['From 1 pound', 'Free writing on top', 'Any base colour', 'Ready the next day'] },
+  { name: 'Chocolate', badge: 'Most ordered', price: 'Rs 900', unit: '/ lb', featured: true,
+    blurb: 'Dense chocolate sponge with a chocolate or vanilla finish.',
+    features: ['From 1 pound', 'Free writing on top', 'Colour match from a photo', 'Same-day if ordered before 9 AM'] },
+  { name: 'Fresh Cream', badge: '2 lb minimum', price: 'Rs 1,200', unit: '/ lb', featured: false,
+    blurb: 'Whipped fresh cream over sponge, for the order that has to look right.',
+    features: ['Two pounds minimum', 'Fruit or chocolate finish', 'Free writing on top', "One day's notice"] }
+];
+
+const QUOTES = [
+  { text: 'Bread at six is why I stopped walking to the big bakery on the main road. Same loaf, half the distance.', who: 'Naeem — Shadman Town' },
+  { text: "Sent the parchi at nine at night and the boy was at the gate in twenty minutes. I didn't even have to change.", who: 'Sana — Sahibdad Goth' },
+  { text: 'Khata since my daughter was in school. Faisal bhai has never once got the account wrong.', who: 'Iqbal — Darul Uloom Road' }
+];
+
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+
+const BOARD = {
+  Mon: [['06:00', 'Bread & Rusk', 40, 26], ['08:00', 'Chicken & Veg Patties', 30, 30], ['11:00', 'Nan Khatai', 20, 9], ['16:00', 'Cake Rusk & Bakarkhani', 22, 14], ['19:00', 'Second Bread Batch', 40, 11]],
+  Tue: [['06:00', 'Bread & Rusk', 40, 31], ['08:00', 'Chicken & Veg Patties', 30, 22], ['11:00', 'Nan Khatai', 20, 20], ['16:00', 'Cake Rusk & Bakarkhani', 22, 17], ['19:00', 'Second Bread Batch', 40, 8]],
+  Wed: [['06:00', 'Bread & Rusk', 40, 19], ['08:00', 'Chicken & Veg Patties', 30, 30], ['11:00', 'Nan Khatai', 20, 6], ['16:00', 'Cake Rusk & Bakarkhani', 22, 22], ['19:00', 'Second Bread Batch', 40, 15]],
+  Thu: [['06:00', 'Bread & Rusk', 40, 33], ['08:00', 'Chicken & Veg Patties', 30, 18], ['11:00', 'Nan Khatai', 20, 12], ['16:00', 'Cake Rusk & Bakarkhani', 22, 9], ['19:00', 'Second Bread Batch', 40, 20]],
+  Fri: [['06:00', 'Bread & Rusk', 40, 40], ['08:00', 'Chicken & Veg Patties', 30, 27], ['11:00', 'Nan Khatai', 20, 14], ['16:00', 'Cake Rusk & Bakarkhani', 22, 22], ['19:00', 'Second Bread Batch', 40, 6]],
+  Sat: [['06:00', 'Bread & Rusk', 40, 24], ['08:00', 'Chicken & Veg Patties', 30, 30], ['11:00', 'Nan Khatai', 20, 17], ['16:00', 'Cake Rusk & Bakarkhani', 22, 11], ['19:00', 'Second Bread Batch', 40, 29]],
+  Sun: [['06:00', 'Bread & Rusk', 40, 16], ['08:00', 'Chicken & Veg Patties', 30, 20], ['11:00', 'Nan Khatai', 20, 5], ['16:00', 'Cake Rusk & Bakarkhani', 22, 8], ['19:00', 'Second Bread Batch', 40, 13]]
+};
+
+const NAV = [
+  { label: 'Home', page: 'home' },
+  { label: 'Menu', page: 'menu' },
+  { label: 'Team', page: 'team' },
+  { label: 'Cakes', page: 'cakes' },
+  { label: 'Order', page: 'order' }
+];
+
+class Component extends DCLogic {
+  state = {
+    page: 'home', day: 'Mon', booked: {}, confirm: null,
+    menuOpen: false, wide: true,
+    stats: { loaves: 0, orders: 0, rating: 0 }
+  };
+
+  componentDidMount() {
+    this.measure();
+    this._onResize = () => this.measure();
+    window.addEventListener('resize', this._onResize);
+    this.runCounters();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+    if (this._raf) cancelAnimationFrame(this._raf);
+  }
+
+  measure() {
+    const wide = window.innerWidth >= 860;
+    if (wide !== this.state.wide) this.setState({ wide, menuOpen: false });
+  }
+
+  runCounters() {
+    const targets = { loaves: 480, orders: 94, rating: 4.87 };
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { this.setState({ stats: targets }); return; }
+    const start = performance.now(), dur = 1500;
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / dur);
+      const e = 1 - Math.pow(1 - t, 3);
+      this.setState({ stats: {
+        loaves: Math.round(targets.loaves * e),
+        orders: Math.round(targets.orders * e),
+        rating: targets.rating * e
+      }});
+      if (t < 1) this._raf = requestAnimationFrame(tick);
+    };
+    this._raf = requestAnimationFrame(tick);
+  }
+
+  flaps(text, accent) {
+    const cells = String(text).split('').map((ch, i) => {
+      const sep = ch === '.' || ch === ',';
+      return React.createElement('span', {
+        key: i + ':' + ch,
+        style: {
+          fontFamily: "'IBM Plex Mono', monospace", fontWeight: 500,
+          fontSize: sep ? '26px' : 'clamp(38px,5.4vw,58px)',
+          lineHeight: 1, letterSpacing: '-.02em',
+          display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+          minWidth: sep ? '12px' : '0.66em',
+          padding: sep ? '0' : '10px 6px 12px',
+          background: sep ? 'transparent' : '#FFFDF7',
+          color: accent ? AMBER : INK,
+          borderTop: sep ? 'none' : '1px solid #E4D2AA',
+          boxShadow: sep ? 'none' : 'inset 0 -1px 0 rgba(44,27,16,.14), inset 0 1px 0 rgba(255,255,255,.7)',
+          transformOrigin: 'top center',
+          animation: 'flapIn .42s cubic-bezier(.3,.8,.3,1) both',
+          alignSelf: sep ? 'flex-end' : 'stretch'
+        }
+      }, ch);
+    });
+    return React.createElement('div', {
+      style: { display: 'flex', gap: '3px', alignItems: 'stretch', perspective: '420px' }
+    }, cells);
+  }
+
+  slotsFor(day) {
+    const booked = this.state.booked;
+    return BOARD[day].map((s, i) => {
+      const id = day + '-' + i;
+      const isBooked = !!booked[id];
+      const taken = s[3] + (isBooked ? 1 : 0);
+      const isFull = !isBooked && taken >= s[2];
+      return { id, day, time: s[0], item: s[1], cap: s[2], taken, isBooked, isFull, isOpen: !isBooked && !isFull };
+    });
+  }
+
+  reserve(slot) {
+    if (slot.isFull || slot.isBooked) return;
+    const ref = 'GB-' + slot.day.toUpperCase() + '-' + slot.time.replace(':', '');
+    const msg = 'Hi Ghousia Bakery, I would like to reserve ' + slot.item + ' from the ' + slot.time + ' batch on ' + slot.day + '.';
+    this.setState(s => ({
+      booked: Object.assign({}, s.booked, { [slot.id]: true }),
+      confirm: { id: slot.id, ref, title: slot.item, meta: slot.day + ' · ' + slot.time + ' · Baked by Shakeel · Tray ' + (slot.taken + 1) + ' of ' + slot.cap }
+    }));
+    try { window.open(waLink(msg), '_blank', 'noopener'); } catch (e) {}
+  }
+
+  renderVals() {
+    const { page, day, stats, confirm } = this.state;
+    const rows = this.slotsFor(day);
+
+    return {
+      wide: this.state.wide,
+      narrow: !this.state.wide,
+      menuOpen: this.state.menuOpen && !this.state.wide,
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+
+      isHome: page === 'home', isMenu: page === 'menu', isTeam: page === 'team',
+      isCakes: page === 'cakes', isOrder: page === 'order',
+      goHome: () => this.go('home'),
+      goMenu: () => this.go('menu'),
+      goOrderWhatsapp: () => { try { window.open(waLink('Hi Ghousia Bakery, I would like to place an order.'), '_blank', 'noopener'); } catch (e) {} },
+
+      nav: NAV.map(n => ({
+        label: n.label,
+        fg: page === n.page ? INK : SAND,
+        line: page === n.page ? AMBER : 'transparent',
+        go: () => this.go(n.page)
+      })),
+
+      tickerLoaves: this.flaps(String(stats.loaves), true),
+      tickerOrders: this.flaps(String(stats.orders), false),
+      tickerRating: this.flaps(stats.rating.toFixed(2), false),
+
+      entries: [
+        { num: '01', title: 'Menu', body: 'Six bakes, fixed batch times, made the same day they sell.', cta: 'See the menu', go: () => this.go('menu') },
+        { num: '02', title: 'Team', body: 'The four people who run the counter, the oven and the bike.', cta: 'Meet the team', go: () => this.go('team') },
+        { num: '03', title: 'Order', body: 'Live oven board with real batch times. Reserve on WhatsApp in one tap.', cta: 'Open the board', go: () => this.go('order') }
+      ],
+
+      quotes: QUOTES.map(q => ({ text: q.text, who: q.who })),
+
+      menu: MENU.map((m, i) => ({
+        num: String(i + 1).padStart(2, '0'),
+        name: m.name, outTime: m.outTime, category: m.category, price: m.price, blurb: m.blurb,
+        bars: [0, 1, 2, 3, 4].map(n => ({ bg: n < m.popularity ? AMBER : '#E4D2AA' }))
+      })),
+
+      team: TEAM.map(t => ({
+        name: t.name, bio: t.bio, meta: t.meta, roleLabel: t.role,
+        slot: t.slot, slotHint: 'Portrait — ' + t.name
+      })),
+
+      tiers: TIERS.map(t => ({
+        name: t.name, badge: t.badge, price: t.price, unit: t.unit, blurb: t.blurb,
+        cta: 'Order via WhatsApp',
+        order: () => { try { window.open(waLink('Hi Ghousia Bakery, I would like to order a ' + t.name + ' cake.'), '_blank', 'noopener'); } catch (e) {} },
+        features: t.features.map(f => ({ text: f })),
+        bg: t.featured ? AMBER : '#FBF3E4',
+        fg: t.featured ? '#FBF3E4' : INK,
+        muted: t.featured ? 'rgba(251,243,228,.78)' : '#7A6650',
+        line: t.featured ? 'rgba(251,243,228,.28)' : '#EEE1C4',
+        tick: t.featured ? 'rgba(251,243,228,.65)' : AMBER,
+        badgeFg: t.featured ? '#FBF3E4' : SAND,
+        badgeLine: t.featured ? 'rgba(251,243,228,.4)' : '#D8C29A',
+        btnBg: t.featured ? '#FBF3E4' : 'transparent',
+        btnFg: t.featured ? AMBER : INK,
+        btnLine: t.featured ? '#FBF3E4' : '#D8C29A'
+      })),
+
+      days: DAYS.map(d => {
+        const open = this.slotsFor(d).filter(s => s.isOpen).length;
+        return {
+          label: d, count: open + ' open',
+          bg: d === day ? '#EFE1C4' : '#F3E7CC',
+          fg: d === day ? INK : '#8C7859',
+          sub: d === day ? AMBER : '#B4A27E',
+          go: () => this.setState({ day: d })
+        };
+      }),
+
+      boardStamp: 'This week · updated ' + new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }),
+
+      rows: rows.map(r => ({
+        time: r.time, item: r.item, baker: 'Shakeel',
+        cap: r.taken + '/' + r.cap,
+        isBooked: r.isBooked, isOpen: r.isOpen, isFull: r.isFull,
+        disabled: r.isFull || r.isBooked,
+        cursor: r.isOpen ? 'pointer' : 'default',
+        rowBg: r.isBooked ? '#FBEEDD' : 'transparent',
+        timeFg: r.isFull ? '#B4A27E' : INK,
+        nameFg: r.isFull ? '#C2AF8E' : INK,
+        capFg: r.isFull ? '#B4A27E' : '#6E5B47',
+        aria: r.item + ' at ' + r.time + ', ' + (r.isBooked ? 'reserved' : r.isFull ? 'sold out' : 'open, tap to reserve'),
+        go: () => this.reserve(r)
+      })),
+
+      hasConfirm: !!confirm,
+      confirmRef: confirm ? confirm.ref : '',
+      confirmTitle: confirm ? confirm.title : '',
+      confirmMeta: confirm ? confirm.meta : '',
+      dismissConfirm: () => this.setState({ confirm: null }),
+      cancelBooking: () => this.setState(s => {
+        const b = Object.assign({}, s.booked);
+        if (s.confirm) delete b[s.confirm.id];
+        return { booked: b, confirm: null };
+      })
+    };
+  }
+
+  go(page) {
+    this.setState({ page, menuOpen: false });
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+}
+
+</script>
+
+</body></html>

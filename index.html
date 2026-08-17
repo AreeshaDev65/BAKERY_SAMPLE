@@ -404,10 +404,10 @@ window.__resources = {
   body { -webkit-font-smoothing:antialiased; }
   * { box-sizing:border-box; }
   button { font:inherit; color:inherit; background:none; border:none; margin:0; }
-  a { color:#C1622D; text-decoration:none; }
+  a { color:#D2401F; text-decoration:none; }
   a:hover { color:#2C1B10; }
-  ::selection { background:#C1622D; color:#FBF3E4; }
-  :focus-visible { outline:2px solid #C1622D; outline-offset:3px; }
+  ::selection { background:#D2401F; color:#FBF3E4; }
+  :focus-visible { outline:2px solid #D2401F; outline-offset:3px; }
   @keyframes flapIn {
     0%   { transform:rotateX(-92deg); opacity:.25; }
     55%  { transform:rotateX(10deg); opacity:1; }
@@ -422,6 +422,9 @@ window.__resources = {
     * { animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; }
   }
   image-slot::part(image) { touch-action: pan-y; }
+  @media (max-width: 860px) {
+    .hero-grid, .cakes-hero-grid { grid-template-columns: 1fr !important; }
+  }
 </style>
 </helmet>
 
@@ -431,7 +434,7 @@ window.__resources = {
     <div style="max-width:1240px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px">
       <button sc-camel-on-click="{{ goHome }}" style="display:flex;align-items:baseline;gap:10px;cursor:pointer">
         <span style="font-family:'Fraunces',serif;font-weight:700;font-size:26px;letter-spacing:.01em">Ghousia Bakery</span>
-        <span style="width:7px;height:7px;background:#C1622D;display:block;transform:translateY(-3px)"></span>
+        <span style="width:7px;height:7px;background:#D2401F;display:block;transform:translateY(-3px)"></span>
       </button>
 
       <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
@@ -439,7 +442,7 @@ window.__resources = {
           <sc-for list="{{ nav }}" as="n" hint-placeholder-count="5">
             <button sc-camel-on-click="{{ n.go }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:8px 0;border-bottom:1px solid transparent;color:{{ n.fg }};border-bottom-color:{{ n.line }}" style-hover="color:#2C1B10">{{ n.label }}</button>
           </sc-for>
-          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;padding:12px 20px;font-weight:600;cursor:pointer" style-hover="background:#A8501F">Order Now</button>
+          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#D2401F;color:#FBF3E4;padding:12px 20px;font-weight:600;cursor:pointer" style-hover="background:#A82F12">Order Now</button>
         </nav>
       </sc-if>
 
@@ -447,7 +450,7 @@ window.__resources = {
         <button sc-camel-on-click="{{ toggleMenu }}" aria-label="Menu" style="display:flex;flex-direction:column;gap:5px;padding:12px;cursor:pointer;border:1px solid #D8C29A">
           <span style="width:20px;height:1.5px;background:#2C1B10;display:block"></span>
           <span style="width:20px;height:1.5px;background:#2C1B10;display:block"></span>
-          <span style="width:13px;height:1.5px;background:#C1622D;display:block"></span>
+          <span style="width:13px;height:1.5px;background:#D2401F;display:block"></span>
         </button>
       </sc-if>
     </div>
@@ -464,18 +467,21 @@ window.__resources = {
   <!-- ══════════════ HOME ══════════════ -->
   <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
   <main>
-    <section style="max-width:1240px;margin:0 auto;padding:clamp(56px,9vw,128px) 24px clamp(40px,6vw,72px)">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,5vw,48px)">
-        <span style="width:36px;height:1px;background:#C1622D;display:block"></span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#8C7859">Artisan Bakery · Est. 2004 · Shadman Town, Karachi</span>
-      </div>
-      <h1 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(46px,10vw,130px);line-height:.98;letter-spacing:-.01em;text-wrap:balance">Bread out of the<br>oven at <span style="color:#C1622D">six.</span></h1>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-top:clamp(32px,5vw,56px);align-items:end">
-        <p style="margin:0;max-width:46ch;color:#6E5B47;font-size:17px;line-height:1.65">Everything on the shelf is baked the same day it's sold — bread and rusk at six, patties at eight, cake rusk by four. What doesn't sell by eleven at night doesn't come back out in the morning.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px">
-          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;white-space:nowrap;padding:18px 30px;font-weight:600;cursor:pointer;min-height:48px" style-hover="background:#A8501F">Order on WhatsApp</button>
-          <button sc-camel-on-click="{{ goMenu }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #D8C29A;white-space:nowrap;padding:18px 30px;cursor:pointer;min-height:48px;color:#2C1B10" style-hover="border-color:#C1622D;color:#C1622D">See today's menu</button>
+    <section class="hero-grid" style="max-width:1240px;margin:0 auto;padding:clamp(40px,7vw,96px) 24px clamp(40px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,5vw,48px)">
+          <span style="width:36px;height:1px;background:#D2401F;display:block"></span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#8C7859">Artisan Bakery · Est. 2004 · Shadman Town, Karachi</span>
         </div>
+        <h1 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(42px,7.5vw,96px);line-height:.98;letter-spacing:-.01em;text-wrap:balance">Bread out of the<br>oven at <span style="color:#D2401F">six.</span></h1>
+        <p style="margin:clamp(24px,3vw,32px) 0 0;max-width:46ch;color:#6E5B47;font-size:17px;line-height:1.65">Everything on the shelf is baked the same day it's sold — bread and rusk at six, patties at eight, cake rusk by four. What doesn't sell by eleven at night doesn't come back out in the morning.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,4vw,40px)">
+          <button sc-camel-on-click="{{ goOrderWhatsapp }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;background:#D2401F;color:#FBF3E4;white-space:nowrap;padding:18px 30px;font-weight:600;cursor:pointer;min-height:48px" style-hover="background:#A82F12">Order on WhatsApp</button>
+          <button sc-camel-on-click="{{ goMenu }}" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #D8C29A;white-space:nowrap;padding:18px 30px;cursor:pointer;min-height:48px;color:#2C1B10" style-hover="border-color:#D2401F;color:#D2401F">See today's menu</button>
+        </div>
+      </div>
+      <div style="position:relative;width:100%;aspect-ratio:4/5;background:#F3E7CC;border:1px solid #E7D6B2;border-radius:4px;overflow:hidden">
+        <image-slot id="ghousia-hero-bread" shape="rect" placeholder="Drop a photo of the display case" src="{{ heroPhotoSrc }}" credit="{{ heroPhotoCredit }}" credit-href="{{ heroPhotoCreditHref }}"></image-slot>
       </div>
     </section>
 
@@ -501,7 +507,7 @@ window.__resources = {
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2">
         <sc-for list="{{ entries }}" as="e" hint-placeholder-count="3">
           <button sc-camel-on-click="{{ e.go }}" style="background:#FBF3E4;text-align:left;padding:clamp(28px,4vw,44px) clamp(24px,3vw,36px);cursor:pointer;display:flex;flex-direction:column;gap:18px;min-height:250px;transition:background .25s ease" style-hover="background:#F5EAD3">
-            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#C1622D">{{ e.num }}</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#D2401F">{{ e.num }}</span>
             <span style="font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4vw,38px);letter-spacing:.005em;line-height:1.05">{{ e.title }}</span>
             <span style="color:#7A6650;font-size:15px;line-height:1.6;max-width:32ch">{{ e.body }}</span>
             <span style="margin-top:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2C1B10">{{ e.cta }} →</span>
@@ -513,13 +519,13 @@ window.__resources = {
     <!-- ══════════════ REGULARS ══════════════ -->
     <section style="border-top:1px solid #E7D6B2;background:#F3E7CC">
       <div style="max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) 24px">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">From the street</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D2401F">From the street</span>
         <h2 style="margin:14px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,5vw,54px);line-height:1.02;letter-spacing:-.005em">What the regulars say.</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2;margin-top:clamp(28px,4vw,44px)">
           <sc-for list="{{ quotes }}" as="q" hint-placeholder-count="3">
             <figure style="margin:0;background:#F3E7CC;padding:clamp(24px,3vw,32px)">
               <p style="margin:0;font-family:'Fraunces',serif;font-size:clamp(19px,2.2vw,23px);line-height:1.35">"{{ q.text }}"</p>
-              <footer style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#A8501F">{{ q.who }}</footer>
+              <footer style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#A82F12">{{ q.who }}</footer>
             </figure>
           </sc-for>
         </div>
@@ -531,12 +537,15 @@ window.__resources = {
   <!-- ══════════════ MENU ══════════════ -->
   <sc-if value="{{ isMenu }}" hint-placeholder-val="{{ false }}">
   <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">02 / Menu</span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D2401F">02 / Menu</span>
     <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Six bakes.<br>Baked to the clock.</h2>
     <p style="margin:24px 0 0;max-width:54ch;color:#6E5B47;font-size:17px;line-height:1.65">Every bake runs on a fixed batch time and comes out the same hour, day after day, so you always know when to send the parchi.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:#E7D6B2;border:1px solid #E7D6B2;margin-top:clamp(36px,5vw,64px)">
       <sc-for list="{{ menu }}" as="m" hint-placeholder-count="6">
         <article style="background:#FBF3E4;padding:clamp(26px,3.5vw,38px);display:flex;flex-direction:column;gap:16px;transition:background .25s ease" style-hover="background:#F5EAD3">
+          <div style="position:relative;width:100%;aspect-ratio:4/3;background:#F3E7CC;border:1px solid #E7D6B2;margin:calc(clamp(26px,3.5vw,38px) * -1) calc(clamp(26px,3.5vw,38px) * -1) 4px">
+            <image-slot id="{{ m.slot }}" shape="rect" placeholder="{{ m.name }}" src="{{ m.img }}" credit="{{ m.imgCredit }}" credit-href="{{ m.imgCreditHref }}"></image-slot>
+          </div>
           <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px">
             <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;color:#A6906D">{{ m.num }}</span>
             <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#2C1B10">{{ m.outTime }}</span>
@@ -563,7 +572,7 @@ window.__resources = {
   <!-- ══════════════ TEAM ══════════════ -->
   <sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
   <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">03 / Team</span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D2401F">03 / Team</span>
     <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Four people.<br>One counter.</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(28px,3.5vw,44px);margin-top:clamp(36px,5vw,64px)">
       <sc-for list="{{ team }}" as="t" hint-placeholder-count="4">
@@ -572,7 +581,7 @@ window.__resources = {
             <image-slot id="{{ t.slot }}" shape="rect" placeholder="{{ t.slotHint }}"></image-slot>
           </div>
           <div style="display:flex;flex-direction:column;gap:10px">
-            <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">{{ t.roleLabel }}</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D2401F">{{ t.roleLabel }}</span>
             <h3 style="margin:0;font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3vw,29px);letter-spacing:.005em;line-height:1.05">{{ t.name }}</h3>
             <p style="margin:0;color:#7A6650;font-size:15px;line-height:1.6">{{ t.bio }}</p>
             <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D;padding-top:6px">{{ t.meta }}</span>
@@ -586,8 +595,15 @@ window.__resources = {
   <!-- ══════════════ CAKES ══════════════ -->
   <sc-if value="{{ isCakes }}" hint-placeholder-val="{{ false }}">
   <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">04 / Cakes</span>
-    <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Give us a day.<br>We'll get it right.</h2>
+    <div class="cakes-hero-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,48px);align-items:center">
+      <div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D2401F">04 / Cakes</span>
+        <h2 style="margin:18px 0 0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">Give us a day.<br>We'll get it right.</h2>
+      </div>
+      <div style="position:relative;width:100%;aspect-ratio:4/3;background:#F3E7CC;border:1px solid #E7D6B2">
+        <image-slot id="ghousia-cakes-hero" shape="rect" placeholder="Drop a photo of a finished cake" src="{{ cakesPhotoSrc }}" credit="{{ cakesPhotoCredit }}" credit-href="{{ cakesPhotoCreditHref }}"></image-slot>
+      </div>
+    </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:clamp(36px,5vw,64px)">
       <sc-for list="{{ tiers }}" as="p" hint-placeholder-count="3">
         <article style="padding:clamp(30px,4vw,44px);display:flex;flex-direction:column;gap:22px;border:1px solid #E7D6B2;background:{{ p.bg }};color:{{ p.fg }}">
@@ -619,7 +635,7 @@ window.__resources = {
   <!-- ══════════════ ORDER ══════════════ -->
   <sc-if value="{{ isOrder }}" hint-placeholder-val="{{ false }}">
   <main style="max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) 24px clamp(72px,10vw,140px)">
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#C1622D">05 / Order</span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#D2401F">05 / Order</span>
     <div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-top:18px">
       <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(38px,6.5vw,78px);line-height:.98;letter-spacing:-.005em">The oven board</h2>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#A6906D">{{ boardStamp }}</span>
@@ -650,7 +666,7 @@ window.__resources = {
           <span style="flex:0 0 78px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:{{ r.capFg }}">{{ r.cap }}</span>
           <span style="flex:0 0 112px;display:flex;justify-content:flex-end">
             <sc-if value="{{ r.isBooked }}" hint-placeholder-val="{{ false }}">
-              <span style="font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:11px;letter-spacing:.16em;padding:8px 12px;background:#C1622D;color:#FBF3E4;transform-origin:top center;animation:flapIn .5s cubic-bezier(.28,.8,.3,1) both;border-top:1px solid rgba(44,27,16,.25)">RESERVED</span>
+              <span style="font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:11px;letter-spacing:.16em;padding:8px 12px;background:#D2401F;color:#FBF3E4;transform-origin:top center;animation:flapIn .5s cubic-bezier(.28,.8,.3,1) both;border-top:1px solid rgba(44,27,16,.25)">RESERVED</span>
             </sc-if>
             <sc-if value="{{ r.isOpen }}" hint-placeholder-val="{{ true }}">
               <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;padding:8px 12px;border:1px solid #D8C29A;color:#2C1B10">OPEN</span>
@@ -664,26 +680,26 @@ window.__resources = {
     </div>
 
     <sc-if value="{{ hasConfirm }}" hint-placeholder-val="{{ false }}">
-      <div role="status" style="margin-top:28px;border:1px solid #C1622D;background:#FBEEDD;padding:clamp(24px,3.5vw,34px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;animation:riseIn .3s ease">
+      <div role="status" style="margin-top:28px;border:1px solid #D2401F;background:#FBEEDD;padding:clamp(24px,3.5vw,34px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;animation:riseIn .3s ease">
         <div style="display:flex;flex-direction:column;gap:10px">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#A8501F">Reserved on WhatsApp · {{ confirmRef }}</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#A82F12">Reserved on WhatsApp · {{ confirmRef }}</span>
           <span style="font-family:'Fraunces',serif;font-weight:600;font-size:clamp(24px,3.2vw,30px);letter-spacing:.005em;line-height:1.05">{{ confirmTitle }}</span>
           <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6E5B47;letter-spacing:.04em">{{ confirmMeta }}</span>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:12px">
           <button sc-camel-on-click="{{ cancelBooking }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid #D8C29A;padding:15px 22px;min-height:48px;cursor:pointer;color:#2C1B10" style-hover="border-color:#2C1B10">Release tray</button>
-          <button sc-camel-on-click="{{ dismissConfirm }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#C1622D;color:#FBF3E4;font-weight:600;padding:15px 22px;min-height:48px;cursor:pointer" style-hover="background:#A8501F">Done</button>
+          <button sc-camel-on-click="{{ dismissConfirm }}" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:#D2401F;color:#FBF3E4;font-weight:600;padding:15px 22px;min-height:48px;cursor:pointer" style-hover="background:#A82F12">Done</button>
         </div>
       </div>
     </sc-if>
 
     <div style="margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
       <div>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#C1622D">Friday</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#D2401F">Friday</span>
         <p style="margin:8px 0 0;color:#6E5B47;font-size:14px;line-height:1.6">The shutter comes down from 1:00 to 2:30 for jumma. The eleven o'clock khatai will still be there when we open back up — the patties usually won't.</p>
       </div>
       <div>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#C1622D">Ramzan</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#D2401F">Ramzan</span>
         <p style="margin:8px 0 0;color:#6E5B47;font-size:14px;line-height:1.6">The oven runs to a different clock. Rusk, papey and bread out by 3 AM for sehri; samosas and pakoras from 4 PM. Ask at the counter for the month's timings.</p>
       </div>
     </div>
@@ -699,18 +715,18 @@ window.__resources = {
         <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A6906D">On Darul Uloom Road since 2004.</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Hours</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D2401F">Hours</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Mon–Sun · 6:00 AM – 11:00 PM</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Friday break · 1:00 – 2:30 PM</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Visit</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D2401F">Visit</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Darul Uloom Road, Shadman Town</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Kala Board, Karachi 75050</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">0332 0000000 · WhatsApp</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:10px">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C1622D">Delivery</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D2401F">Delivery</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Shadman Town, Sahibdad Goth</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">and the Kala Board side of Model Colony</span>
         <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7A6650">Rs 60 charge, free over Rs 1,500</span>
@@ -724,26 +740,53 @@ window.__resources = {
 
 </x-dc>
 <script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
-const AMBER = '#C1622D', INK = '#2C1B10', SAND = '#8C7859';
+const AMBER = '#D2401F', GOLD = '#E8A33D', INK = '#2C1B10', SAND = '#8C7859';
 const WHATSAPP = '923320000000';
 
 function waLink(text) {
   return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
 }
 
+const HERO_PHOTO = {
+  src: 'https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=1200&q=80',
+  credit: 'Photo by Yeh Xintong on Unsplash', creditHref: 'https://unsplash.com/@blsnki'
+};
+const CAKES_PHOTO = {
+  src: 'https://images.unsplash.com/photo-1516054575922-f0b8eeadec1a?auto=format&fit=crop&w=1200&q=80',
+  credit: 'Photo by Henry Be on Unsplash', creditHref: 'https://unsplash.com/@henry_be'
+};
+
 const MENU = [
   { name: 'Bread (Double Roti)', outTime: '6 AM & 7 PM', category: 'Daily', popularity: 5,
-    price: 'Rs 140 / loaf', blurb: 'Baked twice a day so the evening loaf is as soft as the morning one.' },
+    price: 'Rs 140 / loaf', blurb: 'Baked twice a day so the evening loaf is as soft as the morning one.',
+    slot: 'ghousia-menu-bread',
+    img: 'https://images.unsplash.com/photo-1686154596696-d6f594a98af9?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Ben Stein on Unsplash', imgCreditHref: 'https://unsplash.com/@benostein' },
   { name: 'Rusk & Papey', outTime: '6:00 AM', category: 'Daily', popularity: 4,
-    price: 'Rs 60 / 250 g', blurb: 'The dry, twice-baked kind that holds up in chai without going to pieces. Sold loose, by weight.' },
+    price: 'Rs 60 / 250 g', blurb: 'The dry, twice-baked kind that holds up in chai without going to pieces. Sold loose, by weight.',
+    slot: 'ghousia-menu-rusk',
+    img: 'https://images.unsplash.com/photo-1684081856144-34619da21d0c?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Imad 786 on Unsplash', imgCreditHref: 'https://unsplash.com/@imad8321' },
   { name: 'Chicken & Vegetable Patties', outTime: '8:00 AM', category: 'Limited', popularity: 5,
-    price: 'Rs 70–90 / each', blurb: 'Folded and baked at eight. Gone by early afternoon most days.' },
+    price: 'Rs 70–90 / each', blurb: 'Folded and baked at eight. Gone by early afternoon most days.',
+    slot: 'ghousia-menu-patties',
+    img: 'https://images.unsplash.com/photo-1773419808002-bab9e1f840a0?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Neil Marshall on Unsplash', imgCreditHref: 'https://unsplash.com/@smuggrin' },
   { name: 'Nan Khatai', outTime: '11:00 AM', category: 'Daily', popularity: 4,
-    price: 'Rs 280 / 500 g', blurb: 'Short, crumbly, semolina-heavy — bought by the half kilo without tasting first.' },
+    price: 'Rs 280 / 500 g', blurb: 'Short, crumbly, semolina-heavy — bought by the half kilo without tasting first.',
+    slot: 'ghousia-menu-khatai',
+    img: 'https://images.unsplash.com/photo-1661416958404-8636ca761bcd?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Swiss Educational College on Unsplash', imgCreditHref: 'https://unsplash.com/@swissedcol' },
   { name: 'Cake Rusk', outTime: '4:00 PM', category: 'Daily', popularity: 3,
-    price: 'Rs 320 / 500 g', blurb: "Cut from the day's plain cake and baked again until the edges catch." },
+    price: 'Rs 320 / 500 g', blurb: "Cut from the day's plain cake and baked again until the edges catch.",
+    slot: 'ghousia-menu-cakerusk',
+    img: 'https://images.unsplash.com/photo-1504205112279-feb7e1cbdf67?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by NordWood Themes on Unsplash', imgCreditHref: 'https://unsplash.com/@nordwood' },
   { name: 'Bakarkhani & Sheermal', outTime: '4:00 PM', category: 'Weekend favourite', popularity: 5,
-    price: 'Rs 90–120 / each', blurb: 'Made in the afternoon batch — Thursday and Friday evenings they go faster than we can stack them.' }
+    price: 'Rs 90–120 / each', blurb: 'Made in the afternoon batch — Thursday and Friday evenings they go faster than we can stack them.',
+    slot: 'ghousia-menu-bakarkhani',
+    img: 'https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Zayed Ahmed Zadu on Unsplash', imgCreditHref: 'https://unsplash.com/@zayed_ahmed_zadu' }
 ];
 
 const TEAM = [
@@ -928,8 +971,12 @@ class Component extends DCLogic {
       menu: MENU.map((m, i) => ({
         num: String(i + 1).padStart(2, '0'),
         name: m.name, outTime: m.outTime, category: m.category, price: m.price, blurb: m.blurb,
-        bars: [0, 1, 2, 3, 4].map(n => ({ bg: n < m.popularity ? AMBER : '#E4D2AA' }))
+        slot: m.slot, img: m.img, imgCredit: m.imgCredit, imgCreditHref: m.imgCreditHref,
+        bars: [0, 1, 2, 3, 4].map(n => ({ bg: n < m.popularity ? GOLD : '#E4D2AA' }))
       })),
+
+      heroPhotoSrc: HERO_PHOTO.src, heroPhotoCredit: HERO_PHOTO.credit, heroPhotoCreditHref: HERO_PHOTO.creditHref,
+      cakesPhotoSrc: CAKES_PHOTO.src, cakesPhotoCredit: CAKES_PHOTO.credit, cakesPhotoCreditHref: CAKES_PHOTO.creditHref,
 
       team: TEAM.map(t => ({
         name: t.name, bio: t.bio, meta: t.meta, roleLabel: t.role,

@@ -578,7 +578,7 @@ window.__resources = {
       <sc-for list="{{ team }}" as="t" hint-placeholder-count="4">
         <article style="display:flex;flex-direction:column;gap:20px">
           <div style="position:relative;width:100%;aspect-ratio:3/4;background:#F3E7CC;border:1px solid #E7D6B2">
-            <image-slot id="{{ t.slot }}" shape="rect" placeholder="{{ t.slotHint }}"></image-slot>
+            <image-slot id="{{ t.slot }}" shape="rect" placeholder="{{ t.slotHint }}" src="{{ t.img }}" credit="{{ t.imgCredit }}" credit-href="{{ t.imgCreditHref }}"></image-slot>
           </div>
           <div style="display:flex;flex-direction:column;gap:10px">
             <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D2401F">{{ t.roleLabel }}</span>
@@ -792,15 +792,23 @@ const MENU = [
 const TEAM = [
   { name: 'Haji Abdul Rasheed', role: 'Founder', slot: 'ghousia-team-abdul-rasheed',
     bio: 'Opened the shutter in 2004 with one oven and a handcart for deliveries. Still drops by most mornings to check the first batch.',
-    meta: 'Founder · Since 2004' },
+    meta: 'Founder · Since 2004',
+    img: 'https://images.unsplash.com/photo-1758691030490-fe1cb6c972ce?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Vitaly Gariev on Unsplash', imgCreditHref: 'https://unsplash.com/@silverkblack' },
   { name: 'Ustad Shakeel', role: 'Head Baker', slot: 'ghousia-team-shakeel',
     bio: 'On this oven longer than most of the street has lived here. Nothing on the shelf is more than a day old, and he can tell you why by smell alone.',
-    meta: 'Head Baker · Since 2007' },
+    meta: 'Head Baker · Since 2007',
+    img: 'https://images.unsplash.com/photo-1720724658751-efd69c99a892?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Alicia Lucia Photography on Unsplash', imgCreditHref: 'https://unsplash.com/@kit' },
   { name: 'Faisal Rasheed', role: 'Manager', slot: 'ghousia-team-faisal',
     bio: "Haji sahib's son. Runs the counter, the khata book, and the WhatsApp parchi line — often all three at once.",
-    meta: 'Manager · Since 2011' },
+    meta: 'Manager · Since 2011',
+    img: 'https://images.unsplash.com/photo-1753184863498-72e77c60888b?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Saad Ahmad on Unsplash', imgCreditHref: 'https://unsplash.com/@saadahmad_umn' },
   { name: 'Bilal', role: 'Delivery', slot: 'ghousia-team-bilal',
     bio: 'The knock on the gate everyone in Shadman Town already recognises. Twenty to thirty minutes, longer in the evening rush.',
+    img: 'https://images.unsplash.com/photo-1655321840133-e4754281a669?auto=format&fit=crop&w=800&q=80',
+    imgCredit: 'Photo by Evgeniya Iakovleva on Unsplash', imgCreditHref: 'https://unsplash.com/@evgeniain',
     meta: 'Delivery · Since 2018' }
 ];
 
@@ -980,7 +988,8 @@ class Component extends DCLogic {
 
       team: TEAM.map(t => ({
         name: t.name, bio: t.bio, meta: t.meta, roleLabel: t.role,
-        slot: t.slot, slotHint: 'Portrait — ' + t.name
+        slot: t.slot, slotHint: 'Portrait — ' + t.name,
+        img: t.img, imgCredit: t.imgCredit, imgCreditHref: t.imgCreditHref
       })),
 
       tiers: TIERS.map(t => ({
